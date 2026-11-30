@@ -6,6 +6,8 @@ I enjoy building things that solve real problems, learning through hands-on proj
 
 🌐 [javanmyna.fyi](https://javanmyna.fyi)
 
+<img src="https://imgur-archive.ppy.sh/zw1t2tF.gif" alt="Bocchi drinking water" width="180" />
+
 ## What I'm currently doing
 
 - Exploring full-stack web development and intelligent systems.
@@ -23,13 +25,33 @@ I enjoy building things that solve real problems, learning through hands-on proj
 
 ## Tools and technologies
 
-**Languages:** `C++` · `Python` · `Go` · `JavaScript`
+**Languages:**
 
-**Web:** `HTML` · `CSS`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp%2Cpy%2Cgo%2Cjs&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp%2Cpy%2Cgo%2Cjs&amp;theme=light" alt="Programming languages: C++, Python, Go and JavaScript" height="48" />
+</picture>
 
-**Backend & cloud:** `Firebase` · `Supabase` · `Cloudflare`
+**Web:**
 
-**Version control & collaboration:** `Git` · `GitHub`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html%2Ccss&amp;theme=light" alt="Web development: HTML and CSS" height="48" />
+</picture>
+
+**Backend & cloud:**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=firebase%2Csupabase%2Ccloudflare&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=firebase%2Csupabase%2Ccloudflare&amp;theme=light" alt="Backend and cloud: Firebase, Supabase and Cloudflare" height="48" />
+</picture>
+
+**Version control & collaboration:**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git%2Cgithub&amp;theme=light" alt="Version control and collaboration: Git and GitHub" height="48" />
+</picture>
 
 ## Beyond writing code
 
