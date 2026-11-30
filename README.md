@@ -4,7 +4,7 @@ I'm a Computer Science undergraduate at Universiti Sains Malaysia (USM), special
 
 I enjoy building things that solve real problems, learning through hands-on projects, and helping others get started with technology. I believe the skills we learn become more meaningful when we put them to use.
 
-🌐 [javanmyna.fyi](https://javanmyna.fyi)
+🐦‍⬛ [javanmyna.fyi](https://javanmyna.fyi)
 
 <img src="https://imgur-archive.ppy.sh/zw1t2tF.gif" alt="Bocchi drinking water" width="180" />
 
